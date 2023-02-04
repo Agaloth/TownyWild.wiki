@@ -1,1 +1,1 @@
-You can check the config file here: [https://github.com/Agaloth/TownyWild/blob/main/src/main/resources/config.yml](https://github.com/Agaloth/TownyWild/blob/main/src/main/resources/config.yml)
+You can check the config file here, there are comments to help you understand what values to add: [https://github.com/Agaloth/TownyWild/blob/main/src/main/resources/config.yml](https://github.com/Agaloth/TownyWild/blob/main/src/main/resources/config.yml)
